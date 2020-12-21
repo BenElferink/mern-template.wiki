@@ -2,5 +2,5 @@
 
 This is where you can find useful information developing with the MERN stack!
 
-* [Getting started!](https://github.com/belferink1996/MERN-template/wiki/Getting-started!)
+* [How to use this template](https://github.com/belferink1996/MERN-template/wiki/How-to-use-this-template)
 * [Install MongoDB (MacOS)](https://github.com/belferink1996/MERN-template/wiki/Install-MongoDB-(MacOS))
