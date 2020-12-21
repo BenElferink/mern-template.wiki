@@ -1,3 +1,5 @@
+# How to use this template
+
 ## STEP 1:
 
 Click ["Use this template"](https://github.com/belferink1996/MERN-template/generate) to generate a new repository.<br />
