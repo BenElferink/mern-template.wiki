@@ -1,34 +1,43 @@
 MongoDB is a noSQL database.<br />
 source: [https://www.mongodb.com](https://www.mongodb.com)
 
-## STEP 1: Install CLT
+### STEP 1: Install CLT
 
 1. open terminal
 2. `sudo rm -rf /Library/Developer/CommandLineTools`
 3. `sudo xcode-select —install`
-
 <img src='https://github.com/belferink1996/MERN-template/blob/images/images/mongodb/install_clt.png' alt='install clt' width='500' />
 
-## STEP 2: Install Homebrew
+<br />
+<br />
+
+### STEP 2: Install Homebrew
 
 1. [https://brew.sh](https://brew.sh)
 
-## STEP 3: Install MongoDB (community)
+<br />
+
+### STEP 3: Install MongoDB (community)
 
 1. open terminal
 2. `brew tap mongodb/brew`
 3. `brew install mongodb-community`
 
-## STEP 4: Check if installation was a success
+<br />
+
+### STEP 4: Check if installation was a success
 
 1. open terminal
 2. `mongo —version`
-
 <img src='https://github.com/belferink1996/MERN-template/blob/images/images/mongodb/install_success.png' alt='install success' width='500' />
+
+<br />
+<br />
+<br />
 
 # How to use MongoDB:
 
-## START:
+### START:
 
 1. open terminal
 2. `brew services start mongodb-community` starts service
@@ -37,7 +46,7 @@ source: [https://www.mongodb.com](https://www.mongodb.com)
 
 <img src='https://github.com/belferink1996/MERN-template/blob/images/images/mongodb/service_start.png' alt='service started' width='500' />
 
-## STOP:
+### STOP:
 
 1. open mongo shell (terminal)
 2. `CTRL + C` terminates shell
@@ -45,9 +54,9 @@ source: [https://www.mongodb.com](https://www.mongodb.com)
 
 <br />
 
-# If the above method doesn’t work, follow these steps:
+## If the above method doesn’t work, follow these steps:
 
-## START:
+### START:
 
 (where [username] is your computer user, `whoami` will show you that name)
 
@@ -64,7 +73,7 @@ source: [https://www.mongodb.com](https://www.mongodb.com)
 
 <img src='https://github.com/belferink1996/MERN-template/blob/images/images/mongodb/shell_started.png' alt='shell started' width='500' />
 
-## STOP:
+### STOP:
 
 1. open mongo shell (terminal)
 2. `CTRL + C` terminates shell
@@ -75,6 +84,7 @@ Forgot to do step 3, and terminal is closed, no worries:
 1. open terminal
 2. `sudo pkill -f mongod` will ask for password
 
+<br />
 <br />
 <br />
 
