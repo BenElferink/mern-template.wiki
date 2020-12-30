@@ -1,3 +1,5 @@
+# Install MongoDB Community Server (MacOS):
+
 MongoDB is a noSQL database.<br />
 source: [https://www.mongodb.com](https://www.mongodb.com)
 
@@ -35,7 +37,7 @@ source: [https://www.mongodb.com](https://www.mongodb.com)
 <br />
 <br />
 
-# How to use MongoDB:
+# How to use MongoDB Community Server (MacOS):
 
 ### START:
 
@@ -53,8 +55,10 @@ source: [https://www.mongodb.com](https://www.mongodb.com)
 3. `brew services stop mongodb-community` stops service
 
 <br />
+<br />
+<br />
 
-## If the above method doesn’t work, follow these steps:
+# If the above method doesn’t work, follow these steps:
 
 ### START:
 
@@ -83,40 +87,3 @@ Forgot to do step 3, and terminal is closed, no worries:
 
 1. open terminal
 2. `sudo pkill -f mongod` will ask for password
-
-<br />
-<br />
-<br />
-
-# MongoDB CRUD operations in the shell:
-
-Beginners guide to —> mongo (shell)
-
-1. while in mongo shell, type `show dbs` to show all databases
-2. `use [database name]` will select that database
-3. `show collections` will show all arrays of documents (document is object)
-
-## Create:
-
-- `db.[collection name].insertOne({_id: 1, name: 'Ben'})` adds single object to db.collection
-
-## Read:
-
-- `db.[collection name].find()` returns all documents (objects)
-- `db.[collection name].find({age: {$gt: 18}})` returns all with age greater than 18 (using jQuery)
-- `db.[collection name].find({_id: 69}, {name: 1})` returns only object which id is 69. that object will contain only the name property (and id as a default)
-
-## Update:
-
-- `db.[collection name].updateOne({_id: 1}, {$set: {name: 'Not Ben Anymore'}})` updates the object with new property and/or value
-
-## Delete:
-
-- `db.[collection name].deleteOne({name: 'Sarah'})` deletes the document that contains 'Sarah' as the 'name' value
-
-## To delete a database (why?):
-
-1. open mongo shell (terminal)
-2. `show dbs`
-3. `use [database name]`
-4. `db.dropDatabase()` deletes data from database
