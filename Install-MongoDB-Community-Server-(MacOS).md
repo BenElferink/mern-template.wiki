@@ -3,11 +3,11 @@
 MongoDB is a noSQL database.<br />
 source: [https://www.mongodb.com](https://www.mongodb.com)
 
-### STEP 1: Install CLT
+### STEP 1: Install Command Line Tools
 
 1. open terminal
 2. `sudo rm -rf /Library/Developer/CommandLineTools`
-3. `sudo xcode-select —install`
+3. `sudo xcode-select --install`
 <img src='https://github.com/belferink1996/MERN-template/blob/images/images/mongodb/install_clt.png' alt='install clt' width='500' />
 
 <br />
